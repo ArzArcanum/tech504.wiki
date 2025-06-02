@@ -22,7 +22,7 @@ This guide will outline how to setup a github webhook triggering a build on each
 - Under **Source Code Management**, check **Git**
     - **Repository URL:** provide the SSH remote for your git repo (remove .git from the end)
         
-        ![image.png](image.png)
+        ![documentation/gitSshCred.png](documentation/gitSshCred.png)
         
     - **Credentials →** Add → Jenkins
         - **Domain:** Global credentials (unrestricted)
