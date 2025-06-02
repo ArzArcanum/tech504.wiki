@@ -7,8 +7,8 @@ You can configure a Jenkins project to automatically merge a branch when built.
     - **Project URL:** Github repo URL
 - Under **Source Code Management**, check **Git**
     - **Repository URL:** provide the SSH remote for your Git repo (remove .git from the end)
-        
-        ![https://github.com/ArzArcanum/tech504/blob/main/documentation/gitSshCred.png](GitHub SSH link)
+
+        ![GitHub SSH link](https://github.com/ArzArcanum/tech504/blob/main/documentation/gitSshCred.png) 
         
     - **Credentials →** Add → Jenkins
     - Select your **Credentials** from the drop-down box.
